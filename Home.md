@@ -1,1 +1,5 @@
-Welcome to the UltimateParticleEffects wiki!
+Welcome to the Ultimate Particle Effects wiki!  
+Ultimate Particle Effects is a plugin that allows you to create unbelievable particle effects on your Mineraft server.  
+You can buy the plugin here.  
+Or try the demo version here.  
+Demo version has the same functionality as the premium version, but you are limited to only one effect at a time.
