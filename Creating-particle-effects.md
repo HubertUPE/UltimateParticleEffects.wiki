@@ -6,8 +6,8 @@ You can change every particle property expect these located in: Texture Sheet An
 3. Exporting particle effect
 To export your particle system, you have to open scripts folder, which you imported in the installation process, in your assets folder. Drag and drop the “SaveEffect” script on your particle effect. In Save Effect script properties set “duration” to duration of your effect in ticks. Now when you enter play mode it will start recording the effect. Wait until information about saved effect appears in the console. Then you can exit play mode. Now go to Assets/Effects. You should see a new file with a name of the object with “SaveEffect” script. If you don’t click right mouse button and select “refresh”.
 4. Importing effect to Minecraft
-Copy the effect file to Effects folder inside plugin folder. You can use this command in game to test your effect: 
-/upe create location <effect name>
+Copy the effect file to Effects folder inside plugin folder. You can use this command in game to test your effect:  
+/upe create location \<effect name\>  
 For more information see [[Commands and parmissions|Commands and permissions]]  
 PLEASE NOTE:  
 You don’t have to reload plugin/restart server when importing particle effects.
