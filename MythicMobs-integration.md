@@ -1,0 +1,1 @@
+Ultimate Particle Effects adds new mechanics and condition to controll particle effects.
