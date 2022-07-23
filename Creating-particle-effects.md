@@ -9,5 +9,5 @@ To export your particle system, you have to open scripts folder, which you impor
 Copy the effect file to Effects folder inside plugin folder. You can use this command in game to test your effect:  
 **/upe create location \<effect name\>**  
 For more information see [[Commands and parmissions|Commands and permissions]] and [[MythicMobs integration|MythicMobs integration]].  
-PLEASE NOTE:  
-You don’t have to reload plugin/restart server when importing particle effects.
+**PLEASE NOTE:**  
+**You don’t have to reload plugin/restart server when importing particle effects.**
