@@ -5,4 +5,6 @@ Creating your first effect
 
 Tutorials
 * [[Creating 3D objects|Creating 3D objects]]
+  * [[One mesh model|One mesh model]]
+  * [[Multiple meshes model|Multiple meshes model]]
 * [[Morphing|Morphing]]
