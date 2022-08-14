@@ -8,7 +8,13 @@ A new particle system will appear. You can rename it to whatever you want (canno
 You can change every particle property expect these located in: Texture Sheet Animation, Lights, Trails, and Renderer. Changing them will not affect how particle effect will look in Minecraft. The best way of understanding what each property do is to test them yourself. You can also read unity documentation [here](https://docs.unity3d.com/Manual/class-ParticleSystem.html).  
 ![obraz](https://user-images.githubusercontent.com/109823960/184411977-468ded21-eb50-46ef-8d4f-1c8a130dc3b5.png)
 3. Exporting particle effect  
-To export your particle system, you have to open scripts folder, which you imported in the installation process, in your assets folder. Drag and drop the “SaveEffect” script on your particle effect. In Save Effect script properties set “duration” to duration of your effect in ticks. Now when you enter play mode it will start recording the effect. Wait until information about saved effect appears in the console. Then you can exit play mode. Now go to Assets/Effects. You should see a new file with a name of the object with “SaveEffect” script. If you don’t click right mouse button and select “refresh”.
+To export your particle system, select the system and click "Add Component" button at the bottom of the inspector. Type Save Effect and select the script.  
+![obraz](https://user-images.githubusercontent.com/109823960/184546558-0ec3b450-985f-4dcb-97ec-4c994177c44c.png)
+![obraz](https://user-images.githubusercontent.com/109823960/184546582-64606189-4d42-416d-8bbd-8a20386a9338.png)
+
+In Save Effect script properties set “duration” to duration of your effect in ticks. Now when you enter play mode it will start recording the effect. Wait until information about saved effect appears in the console.  
+![obraz](https://user-images.githubusercontent.com/109823960/184546667-ca533c4b-99d3-4669-a693-8a757bf3cf04.png)  
+Then you can exit play mode. Now go to Assets/Effects. You should see a new file with a name of the object with “SaveEffect” script. If you don’t click right mouse button and select “refresh”.
 4. Importing effect to Minecraft   
 Copy the effect file to Effects folder inside plugin folder. You can use this command in game to test your effect:  
 **/upe create location \<effect name\>**  
