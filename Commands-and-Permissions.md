@@ -1,18 +1,22 @@
 Creating particle Effects:  
-There are two types of controlling particle effects:
+There are two types of creating particle effects:
 * Particle Effect created at a specific location:  
 /upe create location \<file name\> \<world\> \<x\> \<y\> \<z\> [particle type] [loop] [backwards] [collide] [id]  
-File name – The name of file containing your particle effect  
-Backwards – if the effect should be played from end to start  
+File name – The name of your effect  
+Loop - should the effect start again when it ends  
+Backwards – should the effect be played from end to start  
+Collide - should players collide with particles  
 Id – You can specify an id, so you can access this effect later.
 * Particle effect created at Entity location/following Entity  
 /upe create entity \<file name\> \<entity\> [particle type] [follow] [rotate] [loop] [backwards] [collide] [id]  
-File name – The name of file containing your particle effect  
+File name – The name of your effect
 Entity – Player name or Entity UUID. The particle effect will be created at entity’s location.  
-Follow – true/false – if a position of the effect should be always entity’s position. The effect will follow the entity.  
-Rotate – true/false – if a rotation of the effect should be always entity’s rotation. The effect will rotate with entity.  
-Backwards – if the effect should be played from end to start  
-Id – You can specify an id, so you can access this effect later.
+Follow – true/false – should the effect follow the entity.  
+Rotate – true/false – should the effect rotate with entity.  
+Loop - should the effect start again when it ends  
+Backwards – should the effect be played from end to start  
+Collide - should players collide with particles  
+Id – You can specify an id, so you can access this effect later.  
 
 Permissions:  
 * ultimateparticleeffects.op – gives you access to all plugin commands
