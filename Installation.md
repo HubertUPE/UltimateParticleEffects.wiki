@@ -8,4 +8,4 @@ In Unity Hub, click “New Project” button. Check "3D" template, enter project
 Download the plugin and put the jar file into your plugins folder. Start the server, plugin will generate a new folder called “UltimateParticleEffects”. Inside this folder you will find another folder called “Scripts”. Drag and drop this folder into your assets folder in Unity.  
 ![Untitled](https://user-images.githubusercontent.com/109823960/184505016-ca3df236-74cc-49a1-8892-b8a650e9296d.png)  
 ![obraz](https://user-images.githubusercontent.com/109823960/184505039-a7f0b6ca-d09a-47b1-afd3-416c555252bf.png)
-Congratulations you have finished installation. [[Now you can move to the next tutorial to create your first particle effect.|Creating particle effects]]
+Congratulations, you have finished installation. [[Now you can move to the next tutorial to create your first particle effect.|Creating particle effects]]
