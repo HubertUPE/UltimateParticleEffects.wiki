@@ -2,11 +2,11 @@ If you don’t have a ready Unity project, please see [[Installation|Installatio
 1. Creating particle effect  
 On the top of the screen select: GameObject > Effects > Particle System.  
 ![obraz](https://user-images.githubusercontent.com/109823960/184408032-b88c1458-159b-4a92-819f-0d7bf3e74c04.png)
-A new particle system will appear. You can rename it to whatever you want (cannot contain spaces), this name will be used by the plugin. In transform component set position in every dimension to 0 so an effect created in Minecraft will be in the same position you will create it. You can change these values to create offset of the effect.  
+A new particle system will appear. You can rename it to whatever you want (cannot contain spaces), this name will be used by the plugin. In transform component set position in every dimension to 0 so an effect created in Minecraft will be at the position, where you create it. You can change these values to create offset of the effect.  
 ![obraz](https://user-images.githubusercontent.com/109823960/184411731-3ab4c5d9-ba09-4e52-9921-0b10a5650d0d.png)
 2. Changing particle properties  
 You can change every particle property expect these located in: Texture Sheet Animation, Lights, Trails, and Renderer. Changing them will not affect how particle effect will look in Minecraft. The best way of understanding what each property does is to test them yourself. You can also read unity documentation [here](https://docs.unity3d.com/Manual/class-ParticleSystem.html).  
-![obraz](https://user-images.githubusercontent.com/109823960/184411977-468ded21-eb50-46ef-8d4f-1c8a130dc3b5.png)
+![obraz](https://user-images.githubusercontent.com/109823960/184411977-468ded21-eb50-46ef-8d4f-1c8a130dc3b5.png). 
 3. Exporting particle effect  
 To export your particle system, select the system and click "Add Component" button at the bottom of the inspector. Type Save Effect and select the script.  
 ![obraz](https://user-images.githubusercontent.com/109823960/184546558-0ec3b450-985f-4dcb-97ec-4c994177c44c.png)
