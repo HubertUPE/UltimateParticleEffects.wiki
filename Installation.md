@@ -1,6 +1,6 @@
 To use Ultimate Particle Effects, you have to download and install Unity.
 1. Installing Unity  
-Go to [https://unity.com/download](https://unity.com/download) and download Unity Hub. Install Unity Hub, then install Unity Editor.
+Go to: [https://unity.com/download](https://unity.com/download) and download Unity Hub. Install Unity Hub, then install Unity Editor.
 2. Creating a new project  
 In Unity Hub, click “New Project” button. Check "3D" template, enter project name and choose a location on your computer. Then click "create project" and wait for Unity to create your project (it may take some time).
 ![Unity Hub 3 1 2 04 05 2022 16_06_34](https://user-images.githubusercontent.com/109823960/184407478-a3161358-0a53-4f3e-b784-2ed8eaca84f1.png)
