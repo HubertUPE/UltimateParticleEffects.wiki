@@ -1,6 +1,6 @@
 If you don’t have a ready Unity project, please see [[Installation|Installation]].
 1. Creating particle effect  
-On the top of the screen select GameObject > Effects > Particle System.  
+On the top of the screen select: GameObject > Effects > Particle System.  
 ![obraz](https://user-images.githubusercontent.com/109823960/184408032-b88c1458-159b-4a92-819f-0d7bf3e74c04.png)
 A new particle system will appear. You can rename it to whatever you want (cannot contain spaces), this name will be used by the plugin. In transform component set position in every dimension to 0 so an effect created in Minecraft will be in the same position you will create it. You can change these values to create offset of the effect.  
 ![obraz](https://user-images.githubusercontent.com/109823960/184411731-3ab4c5d9-ba09-4e52-9921-0b10a5650d0d.png)
