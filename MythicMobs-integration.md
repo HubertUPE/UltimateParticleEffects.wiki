@@ -1,7 +1,7 @@
-Ultimate Particle Effects adds new mechanics and condition to controll particle effects.
-LocationParticleEffect
-Creates an effect at target location.
-Aliases: lpe
+Ultimate Particle Effects adds new mechanics and condition to controll particle effects.  
+LocationParticleEffect  
+Creates an effect at target location.  
+Aliases: lpe  
 | Attribute | Aliases | Description | Default value |
 |-----------|---------|-------------|---------------|
 |filename|file_name, file, f|The name of the effect file|
