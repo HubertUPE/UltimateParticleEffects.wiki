@@ -1,4 +1,4 @@
-Creating particle Effects:  
+**Creating particle Effects:**  
 There are two types of creating particle effects:
 * Particle Effect created at a specific location:  
 /upe create location \<file name\> \<world\> \<x\> \<y\> \<z\> [particle type] [loop] [backwards] [collide] [id]  
@@ -18,5 +18,11 @@ Backwards – should the effect be played from end to start
 Collide - should players collide with particles  
 Id – You can specify an id, so you can access this effect later.  
 
-Permissions:  
+**Removing particle effects:**  
+* Removing all particle effects:  
+/upe removeall
+* Removing specific particle effect:  
+/upe remove \<effect id\>  
+
+**Permissions:**  
 * ultimateparticleeffects.op – gives you access to all plugin commands
