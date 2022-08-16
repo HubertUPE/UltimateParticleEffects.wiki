@@ -9,10 +9,10 @@ Collide - should players collide with particles
 Id – You can specify an id, so you can access this effect later.
 * Particle effect created at entity location/following entity  
 /upe create entity \<file name\> \<entity\> [particle type] [follow] [rotate] [loop] [backwards] [collide] [id]  
-File name – The name of your effect
+File name – The name of your effect  
 Entity – Player name or entity UUID. The particle effect will be created at entity location.  
-Follow – true/false – should the effect follow the entity.  
-Rotate – true/false – should the effect rotate with entity.  
+Follow – should the effect follow the entity.  
+Rotate – should the effect rotate with entity.  
 Loop - should the effect start again when it ends  
 Backwards – should the effect be played from end to start  
 Collide - should players collide with particles  
