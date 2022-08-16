@@ -1,7 +1,9 @@
 Ultimate Particle Effects adds new mechanics and condition to controll particle effects.  
-LocationParticleEffect  
+# LocationParticleEffect  
+### Description:
 Creates an effect at target location.  
-Aliases: lpe  
+### Aliases: 
+lpe  
 | Attribute | Aliases | Description | Default value |
 |-----------|---------|-------------|---------------|
 |filename|file_name, file, f|The name of the effect file|
@@ -10,10 +12,14 @@ Aliases: lpe
 |loop||Should the effect start again when it ends|false
 |backwards|backward|Should the effect be played from end to start|false
 |collide|collisions, collision, collides, col|Should players collide with particles|false
+### Example:
+\- lpe{f=example} @selflocation
 
-EntityParticleEffect  
+# EntityParticleEffect  
+### Description
 Creates an effect at entity location/following entity.  
-Aliases: epe
+### Aliases: 
+epe
 | Attribute | Aliases | Description | Default value |
 |-----------|---------|-------------|---------------|
 |filename|file_name, file, f|The name of the effect file|
@@ -24,3 +30,34 @@ Aliases: epe
 |loop||Should the effect start again when it ends|false
 |backwards|backward|Should the effect be played from end to start|false
 |collide|collisions, collision, collides, col|Should players collide with particles|false
+### Example:
+\- epe{f=example} @self
+
+# RemoveParticleEffect  
+### Description:
+Removes specific particle effect.  
+### Aliases: 
+rpe  
+| Attribute | Aliases | Description | Default value |
+|-----------|---------|-------------|---------------|
+|id||The ID of the effect you want to remove|
+### Example:
+\- rpe{id=example}
+# RemoveAllParticleEffects
+### Description:
+Removes all particle effects.
+### Example:
+\- RemoveAllParticleEffects
+
+# TintParticleEffect
+### Description:
+Tints the effect to a specific color.  
+### Aliases:
+tpe
+| Attribute | Aliases | Description | Default value |
+|-----------|---------|-------------|---------------|
+|id||The ID of the effect you want to tint|
+|duration|d|Duration in ticks, after this time the tint will disappear|10|
+|color|colour, col, c|The hex color of the tint effect|#ff0000
+### Example:
+\- tpe{id=example, d=20, color=#00e33d}
