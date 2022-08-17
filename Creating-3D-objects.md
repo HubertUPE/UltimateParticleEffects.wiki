@@ -1,4 +1,3 @@
-# Creating 3D objects
 ### 1. Importing 3D objects into Unity  
 To import an object into Unity, you can just drag and drop your object into your assets folder.
 ### 2. Prepairing your model
