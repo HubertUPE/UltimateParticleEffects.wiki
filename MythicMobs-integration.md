@@ -1,5 +1,6 @@
 Ultimate Particle Effects adds new mechanics and condition to controll particle effects.  
-# LocationParticleEffect  
+# Mechanics
+## LocationParticleEffect  
 ### Description:
 Creates an effect at target location.  
 ### Aliases: 
@@ -15,7 +16,7 @@ lpe
 ### Example:
 \- lpe{f=example} @selflocation
 
-# EntityParticleEffect  
+## EntityParticleEffect  
 ### Description
 Creates an effect at entity location/following entity.  
 ### Aliases: 
@@ -33,7 +34,7 @@ epe
 ### Example:
 \- epe{f=example} @self
 
-# RemoveParticleEffect  
+## RemoveParticleEffect  
 ### Description:
 Removes specific particle effect.  
 ### Aliases: 
@@ -43,13 +44,13 @@ rpe
 |id||The ID of the effect you want to remove|
 ### Example:
 \- rpe{id=example}
-# RemoveAllParticleEffects
+## RemoveAllParticleEffects
 ### Description:
 Removes all particle effects.
 ### Example:
 \- RemoveAllParticleEffects
 
-# TintParticleEffect
+## TintParticleEffect
 ### Description:
 Tints the effect to a specific color.  
 ### Aliases:
@@ -60,4 +61,12 @@ tpe
 |duration|d|Duration in ticks, after this time the tint will disappear|10|
 |color|colour, col, c|The hex color of the tint effect|#ff0000
 ### Example:
-\- tpe{id=example, d=20, color=#00e33d}
+\- tpe{id=example, d=20, color=#00e33d
+# Conditions
+## CollidesWithParticles
+### Description:
+Checks if caster/target collides with particles.
+### Aliases:
+| Attribute | Aliases | Description | Default value |
+|-----------|---------|-------------|---------------|
+|id||The ID of the effect you want to check for collisions. If not given will check for collisions with all active effects.|
