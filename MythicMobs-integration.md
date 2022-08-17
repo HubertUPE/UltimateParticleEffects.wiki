@@ -67,6 +67,7 @@ tpe
 ### Description:
 Checks if caster/target collides with particles.
 ### Aliases:
+CollideWithParticles
 | Attribute | Aliases | Description | Default value |
 |-----------|---------|-------------|---------------|
 |id||The ID of the effect you want to check for collisions. If not given will check for collisions with all active effects.|
