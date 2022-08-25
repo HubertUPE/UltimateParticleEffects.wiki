@@ -13,6 +13,7 @@ lpe
 |loop||Should the effect start again when it ends|false
 |backwards|backward|Should the effect be played from end to start|false
 |collide|collisions, collision, collides, col|Should players collide with particles|false
+|scale|size|The scale of the effect|1
 ### Example:
 \- lpe{f=example} @selflocation
 
@@ -31,6 +32,7 @@ epe
 |loop||Should the effect start again when it ends|false
 |backwards|backward|Should the effect be played from end to start|false
 |collide|collisions, collision, collides, col|Should players collide with particles|false
+|scale|size|The scale of the effect|1
 ### Example:
 \- epe{f=example} @self
 
